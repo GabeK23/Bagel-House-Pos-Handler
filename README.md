@@ -32,8 +32,6 @@ Java 11+
 
 JavaFX
 
-Maven (optional for build management)
-
 How to Run:
 
 Clone the repository:
